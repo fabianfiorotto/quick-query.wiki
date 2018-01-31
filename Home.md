@@ -1,2 +1,2 @@
 # Connect, query & edit
-![](https://dl.dropboxusercontent.com/u/37770464/quick-query.gif)
+![](https://www.dropbox.com/s/july9z5f54qcs1h/quick-query-screen.gif?raw=1)
