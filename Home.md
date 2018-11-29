@@ -1,7 +1,12 @@
-# Connect, query & edit
+# Getting Started
+After install go to _View >> Toggle Database Browser_
+
+## Connect, query & edit
+Press the plus button <kbd>+</kbd> to create a new connection. Right click on a table and click on _Select Rows - limit 1000_ to auto generate SQL then click on play button <kbd>▶</kbd> to run the query. Double click on a cell to edit (only mysql and postgres)
+ 
 ![](https://www.dropbox.com/s/july9z5f54qcs1h/quick-query-screen.gif?raw=1)
 
-# Result view cursor controls
+## Cursor controls on result view
 
   * <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> or <kbd>↓</kbd> to move the cursor
 
